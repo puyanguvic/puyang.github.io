@@ -21,6 +21,24 @@ lastUpdated: false
 </div>
 
 <div class="publication-entry">
+<div class="publication-entry__year">2026</div>
+<div class="publication-entry__body">
+<p class="publication-entry__title">Finite-Horizon Communication Scheduling under Packet Drops.</p>
+<p class="publication-entry__authors">Limo Yang, Zhijun Wang, Yufei Wang, <strong>Pu Yang</strong></p>
+<p class="publication-entry__meta"><span class="publication-entry__venue">41st Youth Academic Annual Conference of Chinese Association of Automation (YAC), 2026</span><span class="publication-entry__separator">/</span><a href="https://doi.org/10.1109/YAC71005.2026.11615444">IEEE Xplore</a></p>
+</div>
+</div>
+
+<div class="publication-entry">
+<div class="publication-entry__year">2026</div>
+<div class="publication-entry__body">
+<p class="publication-entry__title">Communication-Regulated Event-Triggered State Estimation over Finite Horizons.</p>
+<p class="publication-entry__authors">Limo Yang, Zhijun Wang, Yufei Wang, <strong>Pu Yang</strong></p>
+<p class="publication-entry__meta"><span class="publication-entry__venue">41st Youth Academic Annual Conference of Chinese Association of Automation (YAC), 2026</span><span class="publication-entry__separator">/</span><a href="https://doi.org/10.1109/YAC71005.2026.11616230">IEEE Xplore</a></p>
+</div>
+</div>
+
+<div class="publication-entry">
 <div class="publication-entry__year">2024</div>
 <div class="publication-entry__body">
 <p class="publication-entry__title">DDR: A Deadline-Driven Routing Protocol for Delay Guaranteed Service.</p>
