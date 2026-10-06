@@ -79,7 +79,7 @@
     {\faFacebookF}\hspace{0.5em}#1}
 }
 \newcommand{\website}[1]{
-    \href{https://#1}{\textcolor{black}
+    \href{#1}{\textcolor{black}
     {\faGlobeAmericas}\hspace{0.5em}#1}
 }
 \newcommand{\phone}[1]{
