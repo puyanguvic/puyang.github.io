@@ -3,9 +3,9 @@
     <div class="home-intro__copy">
       <p>
         I am a Senior Machine Learning Researcher at Huawei Canada's Edison Research Center, where
-        I have worked full-time since December 2024. I defended my Ph.D. dissertation in Electrical
-        and Computer Engineering at the University of Victoria in August 2026 under the supervision
-        of <a href="https://www.ece.uvic.ca/~cai/" target="_blank" rel="noreferrer">Dr. Lin Cai</a>.
+        I have worked full-time since December 2024. I hold a Ph.D. in Electrical and Computer
+        Engineering from the University of Victoria, where I was advised by
+        <a href="https://www.ece.uvic.ca/~cai/" target="_blank" rel="noreferrer">Dr. Lin Cai</a>.
       </p>
       <p>
         My current work focuses on AI security and efficient machine learning systems, including
