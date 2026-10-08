@@ -15,7 +15,7 @@
         performance and resource efficiency in modern networks.
       </p>
       <div class="home-intro__links">
-        <a href="/cv/puyang-resume.pdf?v=55517c1">CV</a>
+        <a href="/cv/puyang-resume.pdf?v=20261008-2252">CV</a>
       </div>
     </div>
     <img class="home-intro__image" src="/image/profile.jpg" alt="Pu Yang" />
