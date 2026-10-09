@@ -100,16 +100,6 @@ export default defineConfig({
             ...projectSidebarItems.map(({ text, link }) => ({ text, link }))
           ]
         }
-      ],
-      "/news/": [
-        {
-          text: "News",
-          items: [
-            { text: "Overview", link: "/news/" },
-            { text: "Launched a new website", link: "/news/2026-01-20-launched-new-site" },
-            { text: "Paper accepted", link: "/news/2025-12-05-paper-accepted" }
-          ]
-        }
       ]
     }
   }
