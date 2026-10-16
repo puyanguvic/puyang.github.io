@@ -14,7 +14,7 @@
         delay-guaranteed routing.
       </p>
       <div class="home-intro__links">
-        <a href="/cv/puyang-resume.pdf?v=20261008-2252">CV</a>
+        <a href="/cv/puyang-resume.pdf?v=20261015">CV</a>
       </div>
     </div>
     <img class="home-intro__image" src="/image/profile.jpg" alt="Pu Yang" />
