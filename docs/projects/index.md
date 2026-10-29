@@ -13,7 +13,7 @@ I developed compact language models to detect malicious and policy-violating inp
 
 ### [Data Synthesis](/projects/data-synthesis/)
 
-I lead a team of four PhD researchers studying controllable synthetic data for AI security applications. Our work pairs a diffusion language model generator with an encoder-only discriminator to steer generated data toward target styles.
+I lead a team of four PhD researchers studying style control with diffusion language models for AI security data synthesis. Our GAN-inspired framework pairs a diffusion language model generator with an encoder-only discriminator, using style feedback to steer generated text toward a target style.
 
 ## Computer networks
 
