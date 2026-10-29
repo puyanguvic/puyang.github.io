@@ -68,7 +68,6 @@ jobs:
       - name: Build
         env:
           CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
-          VITE_GOATCOUNTER_URL: ${{ vars.GOATCOUNTER_URL }}
         run: |
           set -euo pipefail
           npm run build

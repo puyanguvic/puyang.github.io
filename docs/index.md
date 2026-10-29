@@ -10,5 +10,3 @@ next: false
 ---
 
 <HomeIntro />
-
-<HomeVisitCounter />

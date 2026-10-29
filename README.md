@@ -33,14 +33,6 @@ This repo is a personal website built with **VitePress** and deployed to **GitHu
 - After rebuilding, commit both the LaTeX source changes and the refreshed PDF
 - CI checks this rule in `.github/workflows/check-cv.yml`: if `cv/` changes, the committed PDF must also change, and the CV must still compile
 
-## Optional visitor counter
-
-- This site supports an optional GoatCounter counter on the homepage.
-- Set the repo variable `GOATCOUNTER_URL` to your GoatCounter site URL, for example `https://example.goatcounter.com`.
-- In GoatCounter site settings, enable `Allow adding visitor counts on your website`; otherwise the homepage total cannot be fetched.
-- The current setup tracks the whole site and shows the site total in the homepage corner.
-- GoatCounter setup reference: https://www.goatcounter.com/help/start
-
 ## Deploy to GitHub Pages
 
 This repo includes a GitHub Actions workflow that builds the site and publishes `./docs/.vitepress/dist` to the `gh-pages` branch on every push to `main`:
