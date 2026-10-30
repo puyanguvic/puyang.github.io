@@ -1,22 +1,36 @@
 ---
 title: Projects
-description: Research and engineering projects.
+description: Research and engineering in AI security, data synthesis, edge inference, and network protocols.
 ---
 
 # Projects
 
-## AI security and machine learning
+My work spans model safety, efficient edge inference, and AI agents for security. My doctoral research focused on mathematical modeling and network protocol design.
+
+## AI security and ML systems
+
+### [Controllable Data Synthesis](/projects/data-synthesis/)
+
+**Role:** Senior ML Research Engineer · **Status:** Ongoing research
+
+I lead four PhD researchers developing style-guided post-training for diffusion language models. Our GAN-inspired generator–discriminator framework steers synthetic text toward target styles, with the goal of supporting model safety training and alignment.
 
 ### [AI Firewall](/projects/ai-firewall/)
 
-I developed compact language models to detect malicious and policy-violating inputs at the application boundary. The project covers domain-specific tokenization, model training, quantization, and inference deployment.
+**Role:** ML Research Engineer · **Deployment:** Huawei firewall products
 
-### [Data Synthesis](/projects/data-synthesis/)
+I developed compact security detection models and the workflow used to train them, then optimized inference for edge deployment.
 
-I lead a team of four PhD researchers studying style control with diffusion language models for AI security data synthesis. Our GAN-inspired framework pairs a diffusion language model generator with an encoder-only discriminator, using style feedback to steer generated text toward a target style.
+- **Detection:** 99% SQL injection detection rate.
+- **Latency:** Millisecond-scale inference through model compression, quantization, and pruning.
+- **Memory:** Reduced memory footprint through weight reuse.
 
-## Computer networks
+### [AI Agents for Security](/projects/ai-agents-for-security/)
+
+My agent work covers two areas: a multimodal phishing detection agent that combines email content, attachments, and URLs as evidence, and permission controls governing AI agents' tool access and resource use.
+
+## Doctoral research
 
 ### [Network Architecture for 6G Networks](/projects/network-architecture-for-6g-network/)
 
-My doctoral research explored adaptable network architecture and protocols for delay-sensitive communication. It included work on transport protocol design, delay-guaranteed routing, and related scheduling methods.
+I studied adaptable network architecture, mathematical models of routing under delay constraints, and transport and routing protocols for time-sensitive traffic. This work includes the DDR and DGR protocols, published at IEEE INFOCOM 2024 and IEEE MASS 2023.

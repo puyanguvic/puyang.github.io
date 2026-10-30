@@ -25,6 +25,8 @@ This repo is a personal website built with **VitePress** and deployed to **GitHu
 ## CV (LaTeX)
 
 - Edit the LaTeX source in `cv/`
+- `cv/puyang-resume.tex` is the one-page industry resume; edit its content in `cv/src/` and its reusable layout commands in `cv/custom-commands.tex`
+- `cv/puyang-academic-cv.tex` and `cv/puyang-academic-cv.pdf` preserve the previous full CV, including talks, awards, service, and the longer publication list
 - Commit the generated PDF copy at `docs/public/cv/puyang-resume.pdf`
 - GitHub Pages publishes that static file directly as: `/cv/puyang-resume.pdf`
 - Rebuild the PDF locally only when the CV source changes (requires a LaTeX install):

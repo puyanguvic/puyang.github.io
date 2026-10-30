@@ -1,28 +1,28 @@
 ---
-title: "Data Synthesis"
-summary: "Style control with diffusion language models for AI security data synthesis."
+title: "Controllable Data Synthesis"
+order: 1
+summary: "Style-guided post-training of diffusion language models for model safety training and alignment."
+description: "Leading four PhD researchers on controllable data synthesis using diffusion language models and an encoder-only style discriminator."
 ---
 
-# Data Synthesis
+# Controllable Data Synthesis
 
-This project studies **style control with diffusion language models** for AI security applications. We investigate how to steer generated text toward a target style and use the resulting synthetic data to support downstream model development.
+**Role:** Senior ML Research Engineer, Huawei Canada · **Status:** Ongoing research
+
+I lead a team of **four PhD researchers** developing controllable data synthesis for model safety training and alignment. Our work focuses on **style-guided post-training of diffusion language models**.
 
 ## Motivation
 
-Security applications often need task data in particular styles, which can be difficult to collect at scale. Our goal is to make the desired style an explicit target for synthetic data generation, with potential uses in post-training and the development of compact security models.
+Safety training and alignment need data that reflects the target task and desired style. We study how to make style an explicit objective in post-training, so a diffusion language model can generate synthetic text suited to these downstream uses.
 
-## Style control with diffusion language models
+## Style-guided post-training
 
-Our approach uses a GAN-inspired framework that pairs a diffusion language model generator with an encoder-only discriminator. The two models connect text generation with feedback about the target style:
+I develop a **GAN-inspired generator–discriminator framework** that pairs a diffusion language model with an encoder-only discriminator:
 
-- **Text generation:** The diffusion language model generates synthetic text for security-related tasks.
-- **Style assessment:** The encoder-only discriminator provides a signal about how well generated text matches the target style.
-- **Generation control:** We use this feedback to steer the generator toward the desired style.
+- **Generator:** A diffusion language model produces synthetic text.
+- **Discriminator:** An encoder-only model provides feedback about how well the text matches the target style.
+- **Post-training:** Style feedback guides adaptation of the generator toward the desired output style.
 
-The central research question is how to turn the discriminator's style signal into effective control over the generated text. The resulting data is intended to support security-related model training; its downstream use is part of the ongoing research.
+## Intended use
 
-## My role
-
-I lead a team of four PhD researchers on controllable data synthesis and design the generator–discriminator framework. My work focuses on the generation method and on connecting style-controlled synthesis with the data needs of AI security applications.
-
-This is ongoing work.
+The resulting synthetic data is intended to support **safety training and alignment of downstream models**.

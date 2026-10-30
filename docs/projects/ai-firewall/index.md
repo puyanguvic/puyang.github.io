@@ -1,16 +1,31 @@
 ---
 title: "AI Firewall"
-summary: "Compact language models for detecting malicious and policy-violating inputs at the application boundary."
+order: 2
+summary: "Edge AI detectors deployed in Huawei firewall products, with inference optimized for latency and memory use."
+description: "Compact security models, a 99% SQL injection detection rate, and edge inference optimization for Huawei firewall products."
 ---
 
 # AI Firewall
 
-Web applications need to identify malicious or policy-violating inputs before those inputs reach the services behind them. This project investigates how compact language models can perform that detection at the application boundary, where inference cost and latency matter alongside detection quality.
+**Role:** ML Research Engineer, Huawei Canada
 
-My work spans the full model pipeline:
+I developed and deployed compact AI detection models in Huawei firewall products. The work combined security classification, deep learning model training, and inference optimization for edge devices.
 
-- **Data representation:** Train domain-specific tokenizers that capture patterns in the inputs the firewall must inspect.
-- **Detection models:** Train small, BERT-family language models for security classification tasks.
-- **Inference:** Quantize the models and deploy them for low-latency detection.
+## Product deployment
 
-The goal is a practical detection component that can run close to the application, with model design and deployment considered together.
+The detection models achieved a **99% SQL injection detection rate** and were deployed in Huawei's firewall product line. They inspect inputs at the application boundary to identify malicious or policy-violating requests.
+
+## Model training
+
+I built a **deep learning training workflow** for security detection models. My work included training domain-specific tokenizers and compact BERT-family models for security classification.
+
+## Edge AI inference optimization
+
+I optimized inference for both latency and memory use on edge devices.
+
+| Area | Methods | Result |
+| --- | --- | --- |
+| Latency | Model compression, quantization, and pruning | Millisecond-scale inference |
+| Memory | Weight reuse | Reduced inference memory footprint |
+
+These optimizations supported deploying the detection models on firewall devices with constrained compute and memory resources.

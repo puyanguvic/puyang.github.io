@@ -1,0 +1,107 @@
+\documentclass[]{puyang-resume}
+\fullname{Pu Yang}
+% \jobtitle{Sofware Engineer}
+
+\begin{document}
+\resumeheader
+{\email{npuyangpu@gmail.com}}
+{\github{puyanguvic}}
+{\phone{+1 778-967-2699}}
+{\website{https://puyang.me/}}
+{\nationality{Canada}}
+
+\begin{section}{Education}
+    \begin{subsectionnobullet}{University of Victoria}{Ph.D. in Electrical and Computer Engineering}{}{May 2020 -- Aug. 2026}
+        \italicitem{Advisor: Dr. Lin Cai}
+        \italicitem{Full-time study through Dec. 2024; dissertation defended Aug. 2026}
+        \italicitem{Research: mathematical modeling and protocol design for delay-guaranteed routing}
+    \end{subsectionnobullet}
+
+    \begin{subsectionnobullet}{Northwestern Polytechnical University}{M.Sc. in Computer Technology}{}{Aug. 2017 -- May 2020}
+        \italicitem{Advisor: Dr. Shining Li}
+        \italicitem{B.Eng. in Software Engineering  \hfill Aug 2012 -- May 2016}
+    \end{subsectionnobullet}
+\end{section}
+
+\sectiontable{Technical \& Research Skills}{
+    \entry{Languages \& Tools}{Python, C/C++, LaTeX}
+    \entry{AI/ML}{PyTorch, Hugging Face Transformers, LLM agents, SLM adaptation, diffusion models, post-training, safety alignment, federated learning}
+    \entry{Edge AI Inference}{Model compression, quantization, pruning, weight reuse for memory optimization}
+    \entry{Systems}{KV-cache optimization, model serving, distributed systems, networking, low-latency inference}
+    \entry{Research Leadership}{Proposal writing; project leadership from application through execution and closeout}
+    \entry{Security}{AI firewall, adversarial robustness, model poisoning, backdoors, content safety, policy enforcement}
+}
+
+\begin{section}{Work Experience}
+    \begin{subsection}{Edison Research Center, Huawei Canada}{Senior ML Research Engineer}{Jan. 2026 -- Present}{Canada}
+        \item Lead four Ph.D. researchers on a data synthesis project for model safety training and alignment
+        \item Develop style-guided post-training for diffusion language models, pairing a diffusion generator with an encoder-only discriminator in a GAN-inspired framework
+        \item Develop permission controls for AI agents to govern tool access and resource use
+        \item Investigate model-poisoning attacks and defenses in federated learning
+    \end{subsection}
+
+    \begin{subsection}{Edison Research Center, Huawei Canada}{ML Research Engineer}{Dec. 2024 -- Dec. 2025}{Canada}
+        \item Built and deployed edge AI detectors in Huawei firewall products with a 99\% SQL injection detection rate
+        \item Optimized edge AI inference: achieved millisecond-scale latency through model compression, quantization, and pruning; reduced memory footprint through weight reuse
+        \item Built a deep learning training workflow and trained domain-specific tokenizers and compact BERT-family models for security classification
+        \item Designed a multimodal phishing detection agent combining email content, attachments, and URLs as evidence and orchestrating LLM calls for threat assessment
+    \end{subsection}
+
+    \begin{subsection}{6G Network Architecture Design}{Ph.D student}{Dec. 2020 -- Jul. 2023}{Victoria, Canada}
+        \item Self-Evolving and Transformative Protocol Architecture for 6G design
+        \item Updatable eXpress Transport Protocol design
+        \item Delay-Guaranteed Routing Protocol design
+    \end{subsection}
+
+\end{section}
+
+% \begin{section} {Intern experience}
+%     \begin{subsection}{Sichuan Huadi Information Technology Co., Ltd}{Software Development Engineer}{Sep. 2015 -- Oct. 2015}{Chengdu, China}
+%     \item Web Development Project Manager for Sichuan Daily
+%     \end{subsection}
+% \end{section}
+
+\begin{section}{Talks}
+
+\begin{subsection}{Toward the 6G network architecture}{}{July 2022}{Wireless Networking Technology Forum Huawei Canada, Victoria, Canada}
+ \item Presented key design principles and challenges for the development of 6G networks, including ultra-low latency, massive connectivity, and enhanced security. Discussed the role of AI-driven network management and potential use cases such as smart cities and autonomous systems.
+ \end{subsection}
+
+ \begin{subsection}{Multi-path routing protocol to support Quality of Service}{}{Sep, 2023}{IEEE MASS 2023, Toronto, Canada}
+ \item Discussed methods to improve network stability in case of congestion and network jamming through the application of multi-path routing protocols, emphasizing their ability to maintain service quality under varying traffic conditions.
+ \end{subsection}
+
+ \begin{subsection}{Deadline Driven Routing Protocol}{}{May 2024}{IEEE Conference on Computer Communications, Vancouver, Canada}
+ \item Presented the Deadline Driven Routing (DDR) protocol, designed to guarantee service with strict delay constraints in real-time communication systems. Discussed the design, implementation, and evaluation of DDR, focusing on its performance in achieving delay guarantees and improving reliability in delay-sensitive applications.
+ \end{subsection}
+
+ \begin{subsection}{Enhancing Cloud Computing with Networking Technique}{}{July 2024}{GenAI and Future Network Forum (Ericsson), Victoria, Canada}
+ \item Explored the integration of advanced networking techniques to enhance the efficiency and scalability of cloud computing infrastructures. Demonstrated how novel routing protocols and optimization strategies can improve cloud service delivery, particularly in large-scale distributed environments.
+ \end{subsection}
+\end{section}
+
+
+
+
+\sectiontable{Professional Service}{
+    \entry{Reviewer}{IEEE INFOCOM, IEEE/ACM Transactions on Networking (ToN), Computer Networks, IEEE Internet of Things Journal, and ACM SIGKDD (KDD)}
+}
+
+\sectiontable{Awards \& Scholarships}{
+    \entry{2024}{Chinese Government Award for Outstanding Self-financed Students Abroad}
+    \entry{2020--2023}{UVic Graduate Fellowship; Excellent Research Intern Achievement}
+    \entry{2017--2019}{NWPU Graduate Scholarship; ACM-ICPC Second Prize of NWPU (2013)}
+}
+
+\begin{section}{Selected Publications}
+    \begin{itemize}
+        \item \textbf{P. Yang}, T. Chang, L. Cai, “DDR: A Deadline-Driven Routing Protocol for Delay Guaranteed Service,” IEEE Conference on Computer Communications (INFOCOM), May 2024.
+        \item \textbf{P. Yang}, L. Cai, T. Chang, “DGR: Delay-Guaranteed Routing Protocol,” 20th IEEE International Conference on Mobile Ad Hoc and Smart Systems (MASS), September 2023.
+
+        \item X. Ren, L. Cai, \textbf{P. Yang}, and J. Ji, “Congestion-aware Delay-guaranteed Scheduling and Routing with Renewal Optimization,” Computer Networks, June 2023.
+
+        \item X. Fan, S. Li, W. Cui, \textbf{P. Yang}, C. Chen, G.-L. Huang, “Mixed-Numerology Channel Division for Wireless Avionics Intracommunications,” Wireless Communications and Mobile Computing, April 2022.
+
+    \end{itemize}
+\end{section}
+\end{document}

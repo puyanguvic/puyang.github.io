@@ -13,6 +13,7 @@ const projectsDir = path.join(docsDir, "projects");
 type ProjectEntry = {
   text: string;
   link: string;
+  order: number;
   date: number;
 };
 
@@ -31,6 +32,7 @@ function getProjectSidebarItems(): ProjectEntry[] {
         const source = readFileSync(indexPath, "utf8");
         const title = source.match(/^title:\s*["']?(.*?)["']?\s*$/m)?.[1];
         const draft = /^draft:\s*true\s*$/m.test(source);
+        const orderValue = source.match(/^order:\s*(\d+)\s*$/m)?.[1];
         const dateValue = source.match(/^date:\s*(.*?)\s*$/m)?.[1];
 
         if (!title || draft) {
@@ -40,6 +42,7 @@ function getProjectSidebarItems(): ProjectEntry[] {
         return {
           text: title,
           link: `/projects/${name}/`,
+          order: orderValue ? Number(orderValue) : Number.MAX_SAFE_INTEGER,
           date: dateValue ? Date.parse(dateValue) : 0
         };
       } catch {
@@ -47,7 +50,7 @@ function getProjectSidebarItems(): ProjectEntry[] {
       }
     })
     .filter((entry): entry is ProjectEntry => entry !== null)
-    .sort((a, b) => b.date - a.date || a.text.localeCompare(b.text));
+    .sort((a, b) => a.order - b.order || b.date - a.date || a.text.localeCompare(b.text));
 }
 
 const projectSidebarItems = getProjectSidebarItems();

@@ -9,7 +9,7 @@
         height="160"
       />
       <h1 id="profile-name" class="home-intro__name">Pu Yang</h1>
-      <p class="home-intro__role">Senior Researcher</p>
+      <p class="home-intro__role">Senior ML Research Engineer</p>
       <p class="home-intro__affiliation">
         Edison Research Center<br />
         Huawei Canada
@@ -19,23 +19,30 @@
     <section class="home-intro__copy" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
       <p>
-        I am a Senior Researcher at the Edison Research Center, Huawei Canada.
-        My research focuses on secure and efficient AI systems.
+        I am a Senior ML Research Engineer at the Edison Research Center, Huawei Canada.
+        I work on AI security, model post-training, and efficient inference on edge devices.
       </p>
       <p>
-        I currently lead a team working on
-        <a href="/projects/data-synthesis/">controllable data synthesis</a> for security
-        applications. I also study permission management for AI agents and robustness against
-        model poisoning in federated learning. My recent work includes
-        <a href="/projects/ai-firewall/">compact language models for low-latency threat detection</a>.
+        I lead four PhD researchers on
+        <a href="/projects/data-synthesis/">controllable data synthesis</a>, developing
+        style-guided post-training for diffusion language models to generate data for model
+        safety training and alignment. I also develop
+        <a href="/projects/ai-agents-for-security/#agent-permission-controls">permission controls for AI agents</a>.
       </p>
       <p>
-        I received my PhD in Electrical and Computer Engineering from the University of Victoria,
+        Previously, I developed
+        <a href="/projects/ai-firewall/">edge AI detection models deployed in Huawei firewall products</a>,
+        optimizing inference for millisecond-scale latency and lower memory use. I also designed a
+        <a href="/projects/ai-agents-for-security/#multimodal-phishing-detection">multimodal phishing detection agent</a>.
+      </p>
+      <p>
+        I received my PhD in Electrical and Computer Engineering from the University of Victoria in August 2026,
         advised by <a href="https://www.ece.uvic.ca/~cai/" target="_blank" rel="noreferrer">Prof. Lin Cai</a>.
-        My doctoral research focused on network protocols and delay-guaranteed routing.
+        My doctoral research focused on
+        <a href="/projects/network-architecture-for-6g-network/">mathematical modeling and protocol design for delay-guaranteed routing</a>.
       </p>
       <nav class="home-intro__links" aria-label="Profile links">
-        <a href="/cv/puyang-resume.pdf?v=20261015" aria-label="CV">
+        <a href="/cv/puyang-resume.pdf?v=20261030" aria-label="CV">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6" />
             <circle cx="12" cy="12" r="2" />
