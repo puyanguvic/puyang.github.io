@@ -19,27 +19,24 @@
     <section class="home-intro__copy" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
       <p>
-        I am a Senior ML Research Engineer at the Edison Research Center, Huawei Canada.
-        I work on AI security, model post-training, and efficient inference on edge devices.
+        I am a Senior ML Research Engineer at the Edison Research Center, Huawei Canada,
+        focusing on AI security, model post-training, and efficient inference on edge devices.
       </p>
       <p>
-        I lead four PhD researchers on
-        <a href="/projects/data-synthesis/">controllable data synthesis</a>, developing
-        style-guided post-training for diffusion language models to generate data for model
-        safety training and alignment. I also develop
-        <a href="/projects/ai-agents-for-security/#agent-permission-controls">permission controls for AI agents</a>.
+        I lead a team of four PhD researchers developing
+        <a href="/projects/data-synthesis/">controllable data synthesis</a> for model safety
+        training and alignment, with a focus on style-guided post-training of diffusion
+        language models. My work also includes
+        <a href="/projects/ai-agents-for-security/#agent-permission-controls">permission controls for AI agents</a>
+        to govern tool invocation and resource access.
       </p>
       <p>
-        Previously, I developed
-        <a href="/projects/ai-firewall/">edge AI detection models deployed in Huawei firewall products</a>,
-        optimizing inference for millisecond-scale latency and lower memory use. I also designed a
-        <a href="/projects/ai-agents-for-security/#multimodal-phishing-detection">multimodal phishing detection agent</a>.
-      </p>
-      <p>
-        I received my PhD in Electrical and Computer Engineering from the University of Victoria in August 2026,
-        advised by <a href="https://www.ece.uvic.ca/~cai/" target="_blank" rel="noreferrer">Prof. Lin Cai</a>.
-        My doctoral research focused on
-        <a href="/projects/network-architecture-for-6g-network/">mathematical modeling and protocol design for delay-guaranteed routing</a>.
+        Previously, I developed and deployed
+        <a href="/projects/ai-firewall/">AI detection models in Huawei firewall products</a>,
+        optimizing inference for millisecond-scale latency and reduced memory usage. I also
+        designed a
+        <a href="/projects/ai-agents-for-security/#multimodal-phishing-detection">multimodal phishing detection agent</a>
+        that combines evidence from email content, attachments, and URLs for threat assessment.
       </p>
       <nav class="home-intro__links" aria-label="Profile links">
         <a href="/cv/puyang-resume.pdf?v=ccdaeeed" aria-label="CV">
