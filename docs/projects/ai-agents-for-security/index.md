@@ -1,28 +1,31 @@
 ---
-title: "AI Agents for Security"
-order: 3
-summary: "Multimodal phishing detection and permission controls for tool-using AI agents."
-description: "Security agent work spanning evidence-driven phishing assessment and controls on AI agents' tool access and resource use."
+title: Phishing Detection and Agent Permissions
+order: 4
+summary: Combining evidence across email, attachments, and URLs while controlling agent access to tools and resources.
+description: Pu Yang’s work on multimodal phishing assessment and authorization for AI agents.
 ---
 
-# AI Agents for Security
+# Phishing detection and agent permissions
 
-My work on security agents covers two areas: using agents to assess threats and developing controls on the tools and resources agents can access.
+Consider an email that asks a recipient to review an invoice. The wording may look routine, while the attachment points to a website unrelated to the sender. An agent needs enough context to identify that discrepancy. It also needs clear limits on what it can do with the link.
+
+These are two distinct problems I have worked on at Huawei Canada.
 
 ## Multimodal phishing detection
 
-**Role:** ML Research Engineer, Huawei Canada
+**ML Research Engineer**
 
-I designed a **multimodal phishing detection agent** that coordinates LLM calls for evidence-based threat assessment.
+I designed an agent that extracts evidence from the message, attachments, and embedded URLs. It coordinates LLM calls to assess the evidence together.
 
-The design connects three parts of the assessment workflow:
-
-- **Evidence collection:** Extract relevant information from the email, its attachments, and its URLs.
-- **LLM orchestration:** Coordinate model calls using the collected evidence.
-- **Threat assessment:** Use the evidence and model responses to assess phishing threats.
+In the invoice example, the email establishes the claimed purpose, the attachment supplies the instructions, and the URL identifies the destination. Looking across all three gives the model a way to assess whether the requested action fits the message.
 
 ## Agent permission controls
 
-**Role:** Senior ML Research Engineer, Huawei Canada
+**Senior ML Research Engineer**
 
-I develop **permission controls for AI agents** to govern tool access and resource use across agentic workflows.
+I develop controls for tool invocation and resource access. The design distinguishes two authorization questions.
+
+- **Tool access.** Which operations may the agent invoke at this stage of the workflow?
+- **Resource access.** Which files, services, or other resources may those operations reach?
+
+For example, permission to extract a URL from a document need not grant permission to visit the destination. This distinction lets a workflow use evidence from an untrusted message while limiting the actions available to the agent.

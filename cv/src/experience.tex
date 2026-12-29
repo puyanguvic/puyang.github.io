@@ -1,17 +1,18 @@
-\section{Experience}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {Huawei Canada --- Edison Research Center}{Canada}
-    {Senior ML Research Engineer}{Jan. 2026 -- Present}
-  \resumeItemListStart
-    \resumeItem{Lead \textbf{four Ph.D. researchers} on data synthesis for \textbf{model safety training and alignment}; develop research proposals and technical approaches.}
-    \resumeItem{Investigate \textbf{model-poisoning attacks and defenses} in federated learning.}
-  \resumeItemListEnd
-
-  \resumeSubSubheading
-    {ML Research Engineer}{Dec. 2024 -- Dec. 2025}
-  \resumeItemListStart
-    \resumeItem{Developed and deployed \textbf{AI security models in Huawei firewall products} for threat detection at the application boundary.}
-    \resumeItem{Designed an \textbf{LLM-based agent} for multimodal phishing assessment.}
-  \resumeItemListEnd
-\resumeSubHeadingListEnd
+\blocktitle{Experience}
+{\large\bfseries Huawei Canada, Edison Research Center}\par
+\vspace{5pt}
+\role{Senior ML Research Engineer}{Jan 2026 – Present}
+\begin{itemize}
+\item Lead \textbf{four PhD researchers} developing synthetic training data for AI safety. Set the technical direction for controlling the writing style of generated examples.
+\item Design a \href{https://puyang.me/projects/data-synthesis/}{post-training method for diffusion language models} that uses feedback from an encoder-only discriminator to steer generation toward a target style.
+\item Benchmarked \textbf{three security models} for latency and throughput. Documented datasets, scripts, and test procedures to investigate performance differences across environments.
+\item Develop permission controls that govern which tools AI agents can invoke and which resources they can access during a workflow.
+\end{itemize}
+\vspace{4pt}
+\role{ML Research Engineer}{Dec 2024 – Dec 2025}
+\begin{itemize}
+\item Deployed compact classifiers in \href{https://puyang.me/projects/ai-firewall/}{Huawei firewall products}. The models achieved a \textbf{99\% detection rate for SQL injection} in security evaluations.
+\item Built the training pipeline for request classification, then trained domain-specific tokenizers and compact BERT classifiers on security data.
+\item Achieved \textbf{millisecond-scale inference} on edge devices through quantization and pruning. Reduced runtime memory use by reusing model weights.
+\item Designed a \href{https://puyang.me/projects/ai-agents-for-security/}{multimodal phishing detection agent} that combines email text, attachments, and embedded URLs as evidence and coordinates LLM calls to assess each message.
+\end{itemize}

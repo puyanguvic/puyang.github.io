@@ -1,36 +1,36 @@
 ---
 title: Projects
-description: Research and engineering in AI security, data synthesis, edge inference, and network protocols.
+description: Selected work by Pu Yang in security model training, edge inference, LLM serving, and network routing.
 ---
 
 # Projects
 
-My work spans model safety, efficient edge inference, and AI agents for security. My doctoral research focused on mathematical modeling and network protocol design.
+## [AI firewall for edge devices](/projects/ai-firewall/)
 
-## AI security and ML systems
+**Shipped in Huawei firewall products** · Model training and inference optimization
 
-### [Controllable Data Synthesis](/projects/data-synthesis/)
+I trained compact BERT classifiers for application traffic and optimized them for edge hardware. The models detected **99% of SQL injection attempts** in evaluation and ran with **millisecond-scale latency**.
 
-**Role:** Senior ML Research Engineer · **Status:** Ongoing research
+## [Controllable text generation for AI safety](/projects/data-synthesis/)
 
-I lead four PhD researchers developing style-guided post-training for diffusion language models. Our GAN-inspired generator–discriminator framework steers synthetic text toward target styles, with the goal of supporting model safety training and alignment.
+**Research lead** · Ongoing work with four PhD researchers
 
-### [AI Firewall](/projects/ai-firewall/)
+Can a model vary the writing style of a training example while preserving the behavior it is meant to test? My team is studying how a separate style evaluator can guide a diffusion language model during post-training.
 
-**Role:** ML Research Engineer · **Deployment:** Huawei firewall products
+## [InferOps](/projects/inferops/)
 
-I developed compact security detection models and the workflow used to train them, then optimized inference for edge deployment.
+**Open source** · Python, vLLM, NVIDIA GB10
 
-- **Detection:** 99% SQL injection detection rate.
-- **Latency:** Millisecond-scale inference through model compression, quantization, and pruning.
-- **Memory:** Reduced memory footprint through weight reuse.
+I built a command-line tool that takes a Linux GPU server from environment checks to a working OpenAI-compatible endpoint. It includes a test client so developers can verify the service before connecting an application.
 
-### [AI Agents for Security](/projects/ai-agents-for-security/)
+## [Phishing detection and agent permissions](/projects/ai-agents-for-security/)
 
-My agent work covers two areas: a multimodal phishing detection agent that combines email content, attachments, and URLs as evidence, and permission controls governing AI agents' tool access and resource use.
+**AI security** · Agent design and access control
 
-## Doctoral research
+I designed an agent that assesses messages using evidence from email text, attachments, and links. I also develop permission controls for agents that use tools or access resources.
 
-### [Network Architecture for 6G Networks](/projects/network-architecture-for-6g-network/)
+## [Deadline-driven routing](/projects/network-architecture-for-6g-network/)
 
-I studied adaptable network architecture, mathematical models of routing under delay constraints, and transport and routing protocols for time-sensitive traffic. This work includes the DDR and DGR protocols, published at IEEE INFOCOM 2024 and IEEE MASS 2023.
+**Doctoral research** · IEEE INFOCOM 2024 and IEEE MASS 2023
+
+I modeled how to deliver more packets before their deadlines and evaluated adaptive routing in ns-3 across four real network topologies.

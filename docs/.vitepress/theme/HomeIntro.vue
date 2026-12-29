@@ -19,27 +19,27 @@
     <section class="home-intro__copy" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
       <p>
-        I am a Senior ML Research Engineer at the Edison Research Center, Huawei Canada,
-        focusing on AI security, model post-training, and efficient inference on edge devices.
+        I’m a Senior ML Research Engineer at Huawei Canada’s Edison Research Center.
+        I train security models and optimize how they run on edge devices.
       </p>
       <p>
-        I lead a team of four PhD researchers developing
-        <a href="/projects/data-synthesis/">controllable data synthesis</a> for model safety
-        training and alignment, with a focus on style-guided post-training of diffusion
-        language models. My work also includes
-        <a href="/projects/ai-agents-for-security/#agent-permission-controls">permission controls for AI agents</a>
-        to govern tool invocation and resource access.
+        I built the training pipeline for compact BERT classifiers and deployed them in
+        <a href="/projects/ai-firewall/">Huawei firewalls</a>. The models detected 99% of
+        SQL injection attempts in evaluation. Quantization and pruning brought inference
+        latency down to milliseconds.
       </p>
       <p>
-        Previously, I developed and deployed
-        <a href="/projects/ai-firewall/">AI detection models in Huawei firewall products</a>,
-        optimizing inference for millisecond-scale latency and reduced memory usage. I also
-        designed a
-        <a href="/projects/ai-agents-for-security/#multimodal-phishing-detection">multimodal phishing detection agent</a>
-        that combines evidence from email content, attachments, and URLs for threat assessment.
+        I now lead four PhD researchers studying how to
+        <a href="/projects/data-synthesis/">generate training data for AI safety</a>
+        with diffusion language models. I also work on
+        <a href="/projects/ai-agents-for-security/">phishing detection and agent permissions</a>.
+      </p>
+      <p>
+        Outside work, I built <a href="/projects/inferops/">InferOps</a>, an open-source
+        tool for deploying and testing vLLM on NVIDIA GPU servers.
       </p>
       <nav class="home-intro__links" aria-label="Profile links">
-        <a href="/cv/puyang-resume.pdf?v=ccdaeeed" aria-label="CV">
+        <a href="/cv/puyang-resume.pdf?v=43b9bbed" aria-label="CV">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6" />
             <circle cx="12" cy="12" r="2" />

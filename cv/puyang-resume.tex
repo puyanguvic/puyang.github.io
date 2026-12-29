@@ -1,49 +1,21 @@
-% One-page industry resume for Machine Learning Engineer / Applied Scientist roles.
-% Layout adapted from Audric Serador's resume, inspired by sb2nov/resume (MIT).
-% The previous academic CV is preserved in puyang-academic-cv.tex.
+% Build with XeLaTeX and Lato.
 \documentclass[letterpaper,11pt]{article}
-
-\usepackage[empty]{fullpage}
-\usepackage{titlesec}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{enumitem}
+\usepackage[margin=0.63in]{geometry}
+\usepackage{fontspec,enumitem,xcolor}
 \usepackage[hidelinks]{hyperref}
-\usepackage[english]{babel}
-\usepackage{tabularx}
-\usepackage{iftex}
-\usepackage[default]{lato}
-
-% pdfLaTeX needs explicit Unicode mappings; XeLaTeX supplies them natively.
-\ifPDFTeX
-  \input{glyphtounicode}
-  \pdfgentounicode=1
-\fi
-
+\IfFontExistsTF{Lato}{\setmainfont{Lato}}{\setmainfont{TeX Gyre Heros}}
+\hypersetup{pdftitle={Pu Yang | Machine Learning Engineering},pdfauthor={Pu Yang}}
+\definecolor{accent}{HTML}{095D68}
+\definecolor{ink}{HTML}{172F42}
 \pagestyle{empty}
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-0.5in}
-\addtolength{\textheight}{1in}
-
-\urlstyle{same}
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
-\titleformat{\section}{
-  \vspace{-4pt}\bfseries\raggedright\large
-}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
-\hypersetup{
-  pdftitle={Pu Yang - Machine Learning Resume},
-  pdfauthor={Pu Yang}
-}
-
-\input{custom-commands}
-
+\setlist[itemize]{leftmargin=14pt,label={\color{accent}•},itemsep=4pt,topsep=4pt,parsep=0pt}
+\newcommand{\blocktitle}[1]{\par\vspace{13pt}{\color{accent}\bfseries\large #1\par}\vspace{2pt}{\color{accent}\hrule}\vspace{8pt}}
+\newcommand{\role}[2]{\textbf{#1}\hfill #2\par}
 \begin{document}
+\raggedright\color{ink}\fontsize{10.7}{14.1}\selectfont
 \input{src/heading}
-\input{src/education}
 \input{src/experience}
 \input{src/projects}
 \input{src/skills}
+\input{src/education}
 \end{document}

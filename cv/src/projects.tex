@@ -1,26 +1,6 @@
-\section{Projects}
-\resumeSubHeadingListStart
-  \resumeProjectHeading{\href{https://puyang.me/projects/data-synthesis/}{Style-Guided Post-Training for Diffusion Language Models}\hfill\textnormal{\small Ongoing}}
-  \resumeItemListStart
-    \resumeItem{Design a \textbf{GAN-inspired post-training framework} that adapts diffusion language models to generate synthetic text in specified styles for downstream safety training and alignment.}
-    \resumeItem{Separate generation from style assessment using an \textbf{encoder-only style discriminator}; use its alignment feedback to guide adaptation of the diffusion generator.}
-  \resumeItemListEnd
-
-  \resumeProjectHeading{\href{https://puyang.me/projects/ai-firewall/}{AI Firewall: Security Classification and Edge Inference}}
-  \resumeItemListStart
-    \resumeItem{Built a security model training workflow with domain-specific tokenizers and compact BERT-family classifiers; achieved a \textbf{99\% SQL injection detection rate} and deployed the models in Huawei firewall products.}
-    \resumeItem{Optimized inference for edge devices with limited compute and memory: achieved \textbf{millisecond-scale latency} through model compression, quantization, and pruning; reduced runtime memory usage through weight reuse.}
-  \resumeItemListEnd
-
-  \resumeProjectHeading{\href{https://puyang.me/projects/ai-agents-for-security/}{Security Agents: Multimodal Phishing Detection and Permission Controls}}
-  \resumeItemListStart
-    \resumeItem{Designed a \textbf{multimodal phishing detection agent} that extracts evidence from email content, attachments, and embedded URLs, then orchestrates LLM calls for evidence-based threat assessment.}
-    \resumeItem{Develop \textbf{permission controls for tool invocation and resource access}, establishing explicit authorization boundaries for agent actions across workflows.}
-  \resumeItemListEnd
-
-  \resumeProjectHeading{\href{https://puyang.me/projects/network-architecture-for-6g-network/}{Delay-Guaranteed Routing (DDR/DGR)}\hfill\textnormal{\small IEEE INFOCOM 2024; IEEE MASS 2023}}
-  \resumeItemListStart
-    \resumeItem{Formulated \textbf{deadline-constrained routing} as an integer program to maximize on-time packet delivery.}
-    \resumeItem{Implemented \textbf{DDR in ns-3} with topology-based path generation and \textbf{Markov-based queueing-delay estimation}; evaluated adaptive forwarding on four real network topologies.}
-  \resumeItemListEnd
-\resumeSubHeadingListEnd
+\blocktitle{Selected Projects}
+\role{InferOps · LLM serving on NVIDIA GPUs}{\href{https://github.com/puyanguvic/inferOps}{\color{accent}github.com/puyanguvic/inferOps}}
+Built a Python CLI for deploying vLLM on Linux GPU servers, including NVIDIA GB10. Automated environment checks, model downloads, service startup, and test requests to an OpenAI-compatible API.\par
+\vspace{6pt}
+\role{\href{https://puyang.me/projects/network-architecture-for-6g-network/}{Deadline-driven routing · University of Victoria}}{IEEE INFOCOM 2024 · IEEE MASS 2023}
+Formulated routing as an integer program to maximize on-time packet delivery. Implemented DDR in ns-3 and evaluated adaptive forwarding on four real network topologies.\par

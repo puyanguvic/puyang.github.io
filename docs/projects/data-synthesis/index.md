@@ -1,28 +1,28 @@
 ---
-title: "Controllable Data Synthesis"
-order: 1
-summary: "Style-guided post-training of diffusion language models for model safety training and alignment."
-description: "Leading four PhD researchers on controllable data synthesis using diffusion language models and an encoder-only style discriminator."
+title: Controllable Text Generation for AI Safety
+order: 2
+summary: Using a style discriminator to guide post-training of diffusion language models.
+description: Ongoing research led by Pu Yang on synthetic text for safety training and alignment.
 ---
 
-# Controllable Data Synthesis
+# Controllable text generation for AI safety
 
-**Role:** Senior ML Research Engineer, Huawei Canada · **Status:** Ongoing research
+**Senior ML Research Engineer · Huawei Canada · Ongoing research**
 
-I lead a team of **four PhD researchers** developing controllable data synthesis for model safety training and alignment. Our work focuses on **style-guided post-training of diffusion language models**.
+I lead four PhD researchers developing synthetic data for model safety training and alignment. I set the research direction and design the post-training approach.
 
-## Motivation
+## What should change across examples?
 
-Safety training and alignment need data that reflects the target task and desired style. We study how to make style an explicit objective in post-training, so a diffusion language model can generate synthetic text suited to these downstream uses.
+A safety evaluation might present the same request as a formal business email and a casual chat message. If the model responds differently, we want to know whether phrasing influenced its decision. That comparison only works if the underlying request stays the same.
 
-## Style-guided post-training
+Our research asks how to give a generator explicit feedback on the writing style of each example.
 
-I develop a **GAN-inspired generator–discriminator framework** that pairs a diffusion language model with an encoder-only discriminator:
+## How the training signal works
 
-- **Generator:** A diffusion language model produces synthetic text.
-- **Discriminator:** An encoder-only model provides feedback about how well the text matches the target style.
-- **Post-training:** Style feedback guides adaptation of the generator toward the desired output style.
+I designed a framework inspired by generative adversarial networks. A **diffusion language model** generates text. A separate **encoder-only discriminator** evaluates how closely the text matches the target style. We use its feedback to guide updates to the generator during post-training.
 
-## Intended use
+Separating these roles makes it possible to examine what the evaluator rewards. For example, a generator could learn to add a formal greeting while leaving the rest of the message unchanged.
 
-The resulting synthetic data is intended to support **safety training and alignment of downstream models**.
+## What remains to be validated
+
+A higher style score alone cannot establish that the examples improve safety training. The open questions are whether the generated variants preserve intent and whether training on them improves performance on unseen examples.

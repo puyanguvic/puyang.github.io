@@ -1,31 +1,31 @@
 ---
-title: "AI Firewall"
-order: 2
-summary: "Edge AI detectors deployed in Huawei firewall products, with inference optimized for latency and memory use."
-description: "Compact security models, a 99% SQL injection detection rate, and edge inference optimization for Huawei firewall products."
+title: AI Firewall for Edge Devices
+order: 1
+summary: Compact BERT classifiers deployed in Huawei firewall products with millisecond-scale inference.
+description: How Pu Yang trained security classifiers and optimized latency and memory use for Huawei firewall devices.
 ---
 
-# AI Firewall
+# AI firewall for edge devices
 
-**Role:** ML Research Engineer, Huawei Canada
+**ML Research Engineer · Huawei Canada**
 
-I developed and deployed compact AI detection models in Huawei firewall products. The work combined security classification, deep learning model training, and inference optimization for edge devices.
+I built the training pipeline and deployed compact classifiers in Huawei firewall products. The models achieved a **99% SQL injection detection rate** in evaluation and ran with **millisecond-scale inference latency** on edge devices.
 
-## Product deployment
+## What the classifier sees
 
-The detection models achieved a **99% SQL injection detection rate** and were deployed in Huawei's firewall product line. They inspect inputs at the application boundary to identify malicious or policy-violating requests.
+An application request can contain ordinary text alongside query parameters, quotes, and operators. In SQL injection detection, a small change in punctuation can change how a database interprets an input.
 
-## Model training
+I trained domain-specific tokenizers on security data and used them with compact BERT classifiers. This gave me control over how the model represented requests and how much computation each classification required.
 
-I built a **deep learning training workflow** for security detection models. My work included training domain-specific tokenizers and compact BERT-family models for security classification.
+## Making inference fit the device
 
-## Edge AI inference optimization
+A firewall has to inspect traffic as requests arrive. Even a model that fits in memory can take too long to run. I addressed latency and runtime memory separately.
 
-I optimized inference for both latency and memory use on edge devices.
-
-| Area | Methods | Result |
+| Constraint | Engineering decision | Outcome |
 | --- | --- | --- |
-| Latency | Model compression, quantization, and pruning | Millisecond-scale inference |
-| Memory | Weight reuse | Reduced inference memory footprint |
+| Time per request | Quantize and prune the compact models | Millisecond-scale inference |
+| Runtime memory | Reuse model weights | Lower memory consumption |
 
-These optimizations supported deploying the detection models on firewall devices with constrained compute and memory resources.
+## Interpreting the detection rate
+
+The 99% figure measures the share of SQL injection attempts the detector identified in evaluation. To assess how often legitimate requests would be blocked, a separate false-positive measurement is needed.
