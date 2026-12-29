@@ -1,19 +1,27 @@
 ---
-title: Phishing Detection and Agent Permissions
+title: AI Security Gateway and Agent Controls
 order: 4
 summary: Combining evidence across email, attachments, and URLs while controlling agent access to tools and resources.
 description: Pu Yang’s work on multimodal phishing assessment and authorization for AI agents.
 ---
 
-# Phishing detection and agent permissions
+# AI security gateway and agent controls
 
-Consider an email that asks a recipient to review an invoice. The wording may look routine, while the attachment points to a website unrelated to the sender. An agent needs enough context to identify that discrepancy. It also needs clear limits on what it can do with the link.
+I work on three decisions in an agent workflow. What can reach the model? What evidence should the model consider? What can the agent do next?
 
-These are two distinct problems I have worked on at Huawei Canada.
+## AI security gateway
+
+**System design · Prompt injection detection**
+
+I explored how a gateway could call a security model before forwarding a request to an LLM. I compared three ways to handle a flagged request. Blocking stops the request, rewriting changes the content the model receives, and a warning lets the workflow continue with a risk signal.
+
+The timing of that decision matters for streaming. Once a client has received part of a response, the gateway cannot retract those tokens. Buffering the entire response allows inspection before release but delays the first visible token. I examined that trade-off when designing where inference and policy checks belong.
 
 ## Multimodal phishing detection
 
 **ML Research Engineer**
+
+Consider an email that asks a recipient to review an invoice. The wording may look routine, while the attachment points to a website unrelated to the sender. An agent needs enough context to identify that discrepancy. It also needs clear limits on what it can do with the link.
 
 I designed an agent that extracts evidence from the message, attachments, and embedded URLs. It coordinates LLM calls to assess the evidence together.
 

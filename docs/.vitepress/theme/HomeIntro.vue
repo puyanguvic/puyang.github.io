@@ -32,14 +32,14 @@
         I now lead four PhD researchers studying how to
         <a href="/projects/data-synthesis/">generate training data for AI safety</a>
         with diffusion language models. I also work on
-        <a href="/projects/ai-agents-for-security/">phishing detection and agent permissions</a>.
+        <a href="/projects/ai-agents-for-security/">AI gateway design, phishing detection, and agent permissions</a>.
       </p>
       <p>
         Outside work, I built <a href="/projects/inferops/">InferOps</a>, an open-source
         tool for deploying and testing vLLM on NVIDIA GPU servers.
       </p>
       <nav class="home-intro__links" aria-label="Profile links">
-        <a href="/cv/puyang-resume.pdf?v=43b9bbed" aria-label="CV">
+        <a href="/cv/puyang-resume.pdf?v=6c760ff3" aria-label="CV">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6" />
             <circle cx="12" cy="12" r="2" />
