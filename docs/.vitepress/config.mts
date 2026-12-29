@@ -17,6 +17,8 @@ type ProjectEntry = {
   date: number;
 };
 
+const draftProjects: string[] = [];
+
 function getProjectSidebarItems(): ProjectEntry[] {
   return readdirSync(projectsDir)
     .map((name) => {
@@ -36,6 +38,7 @@ function getProjectSidebarItems(): ProjectEntry[] {
         const dateValue = source.match(/^date:\s*(.*?)\s*$/m)?.[1];
 
         if (!title || draft) {
+          if (draft) draftProjects.push(`projects/${name}/index.md`);
           return null;
         }
 
@@ -56,6 +59,7 @@ function getProjectSidebarItems(): ProjectEntry[] {
 const projectSidebarItems = getProjectSidebarItems();
 
 export default defineConfig({
+  srcExclude: draftProjects,
   title: "Pu Yang",
   description: "Personal website of Pu Yang",
   lastUpdated: true,
